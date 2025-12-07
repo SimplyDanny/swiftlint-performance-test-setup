@@ -1,0 +1,5 @@
+excluded:
+  - "**/.hidden/**/*.swift"
+
+opt_in_rules:
+  - all
